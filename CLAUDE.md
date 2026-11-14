@@ -8,3 +8,9 @@
 - Run `python scripts/catalog.py check` before committing. Use `--verify-sources` when adding or changing pinned evidence. This fetches text only and never executes upstream code.
 - Keep AGENTS.md and CLAUDE.md byte-identical. Commit and push scoped authorized changes; preserve unrelated work. Never wait for Actions after pushing; record pending verification in NEXT.md.
 - Publishing this repo does not authorize promotion posts, messages, deployments, merges or installing third-party modding tools.
+
+## Code style
+
+- Do not add comments to code. Make code self-explanatory through descriptive
+  names, small focused functions and clear control flow. Put rationale and usage
+  explanations in Markdown documentation.
