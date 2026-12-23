@@ -17,7 +17,7 @@ The authorized seed is complete and published. No additional implementation is a
 ## Owner actions
 
 - Optional promotion to relevant communities; no outreach is authorized or automated.
-- Review dated use reports and trial results at the 2026-10-27 checkpoint.
+- Decide the next step after the 2026-12-23 review, which was [inconclusive](docs/traction.md): park the project, or promote it and set a new review date. Until then the seed stays as it is.
 
 ## Deferred suggestions
 
