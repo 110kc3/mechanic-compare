@@ -29,7 +29,7 @@ This is a decision threshold, not a prediction. If exposure is too low, record t
 | Date | Exposure | Human use | Contributions | Benchmark | Decision |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-13 | [Public seed published](https://github.com/110kc3/mechanic-compare); no exposure measured | None established | None established | Not run | Await evidence at the manual checkpoint |
-| 2026-12-23 (late review; planned for 2026-10-27) | 0 stars, 0 forks, 0 watchers. GitHub traffic for December 9–22: 1 view (1 unique), 7 clones (7 unique), no referrers | None: 0 issues | None: 0 pull requests | Not run | Inconclusive: exposure is too low. The continue gate is not met |
+| 2026-12-23 (late review; planned for 2026-10-27) | 0 stars, 0 forks, 0 watchers. GitHub traffic for December 9–22: 1 view (1 unique), 7 clones (7 unique), no referrers | None: 0 issues | None: 0 pull requests | Not run | Inconclusive: exposure is too low. The continue gate is not met. The owner parked the project |
 
 The December 23 numbers come from the GitHub API. GitHub keeps traffic for 14 days only, so
 views and clones around October 27 are unknown. Clones can be bots.
